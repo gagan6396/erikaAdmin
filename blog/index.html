@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Blog</h1>
+    </header>
+    <main>
+        <!-- PHP: Fetch and display blog posts here -->
+        <div id="posts">
+            <!-- Blog posts will be loaded here by JS or PHP -->
+        </div>
+        <section id="new-post">
+            <h2>Add New Post</h2>
+            <form id="postForm" method="POST" action="add_post.php">
+                <input type="text" name="title" placeholder="Title" required>
+                <textarea name="content" placeholder="Content" required></textarea>
+                <button type="submit">Add Post</button>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html> 
